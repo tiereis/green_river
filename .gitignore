@@ -1,0 +1,47 @@
+# ==================================
+# Back-end (Python e Django)
+# ==================================
+
+# Ignora cache e arquivos compilados
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Arquivos de log e configurações
+*.log
+*.pot
+*.pyc
+
+# Arquivos específicos do projeto
+/backend/db.sqlite3
+/backend/media/
+/backend/staticfiles/
+
+# Ambientes e variáveis
+.env
+.env.*
+
+# ==================================
+# Front-end (React e Node)
+# ==================================
+
+# Dependências
+/frontend/node_modules/
+/frontend/.pnp
+/frontend/.pnp.js
+
+# Build de produção
+/frontend/build/
+/frontend/coverage/
+
+# Logs e arquivos de ambiente locais
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+/frontend/.env.local
+/frontend/.env.development.local
+/frontend/.env.test.local
+/frontend/.env.production.local
+
+# Outros
+.DS_Storeg
